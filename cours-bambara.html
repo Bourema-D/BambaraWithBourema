@@ -42,12 +42,65 @@
     footer{text-align:center;background:#0f1724;color:#e2e8f0;padding:25px 15px;font-size:13px}
     @media(max-width:650px){.features,.prices,.steps{grid-template-columns:1fr}.hero{padding:42px 18px 48px}.hero p{font-size:16px}section{padding:22px 18px}.topbar{padding:14px 18px;gap:12px}.navlinks{gap:12px}.navlinks a{font-size:13px}.actions .button{width:100%}.container{padding:24px 14px 36px}h2{font-size:23px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    /* ===== QUESTIONS FRÉQUENTES ===== */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.faq-item {
+  background: #f7f8fb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.faq-item summary {
+  font-weight: 600;
+  color: #4e4376;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+.faq-item summary:hover {
+  color: #2b5876;
+}
+
+.faq-item[open] {
+  border-color: #4e4376;
+}
+
+.faq-item p {
+  margin: 14px 0 0;
+  color: #374151;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .faq-item {
+    padding: 14px;
+  }
+
+  .faq-item summary {
+    font-size: 14px;
+  }
+}
   </style>
 </head>
 <body>
   <nav class="topbar" aria-label="Navigation principale">
     <a class="brand" href="./">BD · Bourema Diarra</a>
-    <div class="navlinks"><a href="#cours">Les cours</a><a href="#tarifs">Tarifs</a><a href="#contact">Contact</a><a class="lang" href="./" lang="en">English version</a></div>
+    <div class="navlinks">
+  <a href="#cours">Les cours</a>
+  <a href="#tarifs">Tarifs</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+  <a class="lang" href="./" lang="en">English version</a>
+</div>
   </nav>
   <header class="hero">
     <div class="hero-inner">
@@ -107,6 +160,71 @@
         <li><strong>Retrouvons-nous en ligne.</strong><p>Rejoignez votre première séance sur Google Meet et commencez à pratiquer le bambara.</p></li>
       </ol>
     </section>
+    <!-- QUESTIONS FRÉQUENTES -->
+<section id="faq" class="card" aria-labelledby="faq-title">
+
+  <h2 id="faq-title">
+    Questions fréquentes sur l'apprentissage du bambara
+  </h2>
+
+  <p>
+    Tout ce qu'il faut savoir avant de commencer vos cours de bambara en ligne.
+  </p>
+
+  <div class="faq-list">
+
+    <details class="faq-item">
+      <summary>Le bambara est-il difficile à apprendre ?</summary>
+      <p>Comme toute langue, le bambara nécessite une pratique régulière.
+      Grâce à des cours structurés, des explications claires et
+      l'accompagnement d'un professeur natif, vous pouvez progresser
+      à votre rythme et gagner en confiance.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Peut-on apprendre le bambara en ligne sans aucune connaissance préalable ?</summary>
+      <p>Bien sûr ! Les cours sont accessibles aux débutants complets.
+      Nous commençons par les salutations, la prononciation,
+      le vocabulaire courant et la construction de phrases simples.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Combien coûtent les cours particuliers de bambara ?</summary>
+      <p>Un cours individuel de 60 minutes coûte 15 €.
+      Des forfaits avantageux sont également disponibles :
+      5 cours à 67,50 € et 10 cours à 130 €.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Mes enfants peuvent-ils apprendre le bambara en ligne ?</summary>
+      <p>Oui. Je propose des cours personnalisés pour les enfants
+      et les familles souhaitant transmettre la langue bambara
+      et préserver leur lien avec la culture malienne.
+      Les activités sont adaptées à l'âge, au niveau et au rythme
+      d'apprentissage de chaque enfant.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Quelle est la différence entre le bambara et le bamanankan ?</summary>
+      <p>Le bambara et le bamanankan désignent la même langue.
+      Bamanankan est le nom utilisé par ses locuteurs natifs,
+      tandis que bambara est l'appellation couramment utilisée
+      en français.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Peut-on suivre des cours de bambara depuis l'étranger ?</summary>
+      <p>Oui ! Les cours se déroulent en ligne via Google Meet.
+      Que vous résidiez en France, en Belgique, en Suisse,
+      au Canada, aux États-Unis, en Australie ou ailleurs,
+      nous pouvons convenir d'un horaire adapté à votre
+      disponibilité et à votre fuseau horaire.</p>
+    </details>
+
+  </div>
+
+</section>
+<!-- FIN QUESTIONS FRÉQUENTES -->
     <section class="contact" aria-labelledby="contact">
       <h2 id="contact">Prêt à commencer ?</h2>
       <p>J'accueille de nouveaux élèves pour des cours de bambara en ligne. Parlez-moi de votre projet : nous trouverons ensemble une formule adaptée à vos besoins.</p>
