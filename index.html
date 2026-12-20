@@ -573,6 +573,53 @@
       .btn,.lesson-card{transition:none}
       .btn:hover,.lesson-card:hover{transform:none}
     }
+    /* ===== FREQUENTLY ASKED QUESTIONS ===== */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.faq-item {
+  background: #f7f8fb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.faq-item summary {
+  font-weight: 600;
+  color: #4e4376;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+.faq-item summary:hover {
+  color: #2b5876;
+}
+
+.faq-item[open] {
+  border-color: #4e4376;
+}
+
+.faq-item p {
+  margin: 14px 0 0;
+  color: #374151;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .faq-item {
+    padding: 14px;
+  }
+
+  .faq-item summary {
+    font-size: 14px;
+  }
+}
   </style>
 </head>
 <body>
@@ -587,10 +634,11 @@
       </div>
     </div>
 
-    <nav class="navlinks" aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#work">My Work</a>
+     <nav class="navlinks" aria-label="Main navigation">
+       <a href="#about">About</a>
+       <a href="#work">My Work</a>
       <a href="#services">Services</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
       <a href="cours-bambara.html" lang="fr">🇫🇷 Français</a>
     </nav>
@@ -1092,6 +1140,67 @@
 
     </div><!-- end grid -->
 
+  <!-- FREQUENTLY ASKED QUESTIONS -->
+<section id="faq" class="card" aria-labelledby="faq-title" style="margin-top:34px">
+
+  <h2 id="faq-title" class="section-title">
+    Frequently Asked Questions About Learning Bambara
+  </h2>
+
+  <p class="sub">
+    Everything you need to know before starting your Bambara lessons.
+  </p>
+
+  <div class="faq-list">
+
+    <details class="faq-item">
+      <summary>Is Bambara difficult to learn?</summary>
+      <p>Like any language, Bambara requires regular practice.
+      However, with structured lessons, clear explanations and
+      guidance from a native speaker, beginners can gradually
+      develop their confidence and communication skills.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can I learn Bambara online as a complete beginner?</summary>
+      <p>Absolutely! No previous knowledge of Bambara is required.
+      Lessons are adapted to your level, starting with greetings,
+      pronunciation, vocabulary and basic sentence structures.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>How much do private Bambara lessons cost?</summary>
+      <p>Individual online lessons cost €15 for 60 minutes.
+      Discounted packages of five lessons (€67.50) and ten
+      lessons (€130) are also available.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can my children learn Bambara online?</summary>
+      <p>Yes. I offer personalized lessons for children and
+      families who want to maintain their connection with the
+      Bambara language and Malian culture. Activities are adapted
+      to the child's age, level and learning pace.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>What is the difference between Bambara and Bamanankan?</summary>
+      <p>Bambara and Bamanankan refer to the same language.
+      Bamanankan is the name used by its native speakers,
+      while Bambara is widely used internationally.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can I learn Bambara from Australia, Europe or the United States?</summary>
+      <p>Yes! Lessons are conducted online through Google Meet.
+      Wherever you live, we can arrange a suitable lesson time
+      based on your availability and time zone.</p>
+    </details>
+
+  </div>
+
+</section>
+<!-- END FAQ -->
     <!-- final CTA -->
     <section class="card" style="margin-top:34px; text-align:center">
       <h3 class="section-title">Ready to start learning Bambara?</h3>
